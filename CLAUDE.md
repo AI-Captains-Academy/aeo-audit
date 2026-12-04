@@ -84,7 +84,7 @@ Task tool with all that content pasted  <- doubled context usage
 ## Workflow: /run-audit
 
 ### Phase 1: Input & Planning (MANDATORY)
-1. Read `config/member-profile.md` for member branding/niche and optional API key
+1. Read `config/member-profile.md` for member branding/niche and optional API key. If it does not exist, tell the user to run `/setup` first and stop.
 2. Collect: business URL, competitor URLs (or "auto-find"), target location, prospect logo URL (optional)
 3. **Ask: "Light mode or full mode?"**
    - **Light**: Quick research + AEO snapshot + cold email. Fewer tokens, fast outreach asset.
