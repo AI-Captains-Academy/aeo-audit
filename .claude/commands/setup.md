@@ -115,7 +115,7 @@ Setup complete. Your profile is saved at config/member-profile.md.
 
 You can edit it anytime. Run /run-audit to generate your first audit.
 
-Note: Tool permissions are pre-configured in .claude/settings.local.json.
+Note: Tool permissions are pre-configured in .claude/settings.json.
 You won't need to approve individual tool calls during audit runs.
 
 Tip: AEO (Answer Engine Optimization) is what makes your audits stand out.

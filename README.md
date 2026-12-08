@@ -8,14 +8,21 @@ Built for the "did the work first" sales motion: run the audit on a prospect wit
 
 ## Requirements
 
-- [Claude Code](https://docs.anthropic.com/en/docs/claude-code) CLI installed and configured
+- [Claude Code](https://code.claude.com/docs/en/setup) CLI installed and configured
+- [Git](https://git-scm.com/downloads), to copy the rig
 
 ## Setup
 
-1. Clone this repo
-2. Open the `aeo-audit/` directory in Claude Code
-3. Run `/setup` to configure your branding, niche, pricing, and optional API key
-4. You're ready to run audits
+1. Copy the rig and open it in Claude Code:
+
+   ```bash
+   git clone https://github.com/AI-Captains-Academy/aeo-audit.git
+   cd aeo-audit
+   claude
+   ```
+
+2. Run `/setup` to configure your branding, niche, pricing, and optional API key
+3. Run `/run-audit` to audit your first business
 
 ## Usage
 
@@ -32,7 +39,7 @@ You'll be asked for:
 - Prospect logo URL (optional, full mode only)
 - Mode: light or full
 
-The rig runs a 10-agent pipeline:
+The rig runs an 11-agent pipeline:
 
 1. **Web Crawler** -- crawls the site via WebFetch for HTML analysis, meta tags, schema, headings
 2. **API Caller** -- calls free APIs (PageSpeed, TLS/SSL via curl, W3C Validator, Wayback, WHOIS) for real metrics
@@ -144,3 +151,7 @@ Your settings live in `config/member-profile.md`. Run `/setup` to configure, or 
 |---------|-------------|
 | `/setup` | Configure your branding, niche, pricing, and API key |
 | `/run-audit` | Generate a complete AEO & SEO audit for a business |
+
+## Credits
+
+Inspired by the [safe-agentic-workflow](https://github.com/bybren-llc/safe-agentic-workflow) pattern by Bybren LLC.

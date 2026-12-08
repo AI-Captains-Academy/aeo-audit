@@ -2,6 +2,10 @@
 
 Generate an AEO & SEO audit for a target business. Choose light mode (AEO snapshot + cold email for prospecting) or full mode (25-35 page report + executive summary + cover letter + follow-up emails).
 
+## Before Anything Else
+
+If `config/member-profile.md` does not exist, tell the user "Run /setup first. It saves your branding and preferences, which every audit uses." and stop. Do not ask for any input below.
+
 ## Input: $ARGUMENTS
 
 If no arguments provided, ask the user for:

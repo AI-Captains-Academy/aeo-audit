@@ -16,17 +16,14 @@
       "Bash(wc:*)",
       "Bash(whois:*)",
       "Bash(cat:*)",
-      "Bash(python3:*)",
       "Bash(grep:*)",
       "Bash(find:*)",
       "Bash(tail:*)",
       "Bash(sed:*)",
       "Bash(awk:*)",
       "Bash(tee:*)",
-      "Bash(printf:*)"
+      "Bash(printf:*)",
+      "Bash(sleep:*)"
     ]
-  },
-  "enabledMcpjsonServers": [
-  ],
-  "enableAllProjectMcpServers": true
+  }
 }

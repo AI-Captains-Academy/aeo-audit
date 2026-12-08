@@ -2,13 +2,11 @@
 output/*/
 !output/.gitkeep
 
-# Saved voice profiles (email-automation only)
-config/voices/*/
-!config/voices/.gitkeep
-
 # Member config (personal/private)
 config/member-profile.md
-config/lead-criteria.md
+
+# Personal Claude Code settings
+.claude/settings.local.json
 
 # Secrets
 .env
